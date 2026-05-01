@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(winget install --id Casey.Just -e --accept-package-agreements --accept-source-agreements 2>&1)",
+      "PowerShell(winget install --id jqlang.jq -e --accept-package-agreements --accept-source-agreements 2>&1)"
+    ]
+  }
+}
